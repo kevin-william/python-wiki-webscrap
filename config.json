@@ -1,5 +1,6 @@
 {
-    "max_articles": 20000,
-    "delay": 0.8,
-    "links_per_page": 10
+    "max_articles": 1100,
+    "delay": 3,
+    "links_per_page": 20,
+    "min_words": 200
 }
